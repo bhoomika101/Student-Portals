@@ -1,0 +1,14 @@
+<div class="card p-4">
+  <h3>All Students</h3>
+  <div *ngIf="students.length === 0">No students yet.</div>
+  <table *ngIf="students.length>0" class="table table-bordered">
+    <tr>
+      <th>Name</th><th>Age</th><th>Class</th><th>Section</th><th>Father</th><th>Mother</th><th>Blood Group</th>
+    </tr>
+    <tr *ngFor="let s of students">
+      <td>{{s.name}}</td><td>{{s.age}}</td><td>{{s.class}}</td><td>{{s.section}}</td>
+      <td>{{s.father}}</td><td>{{s.mother}}</td><td>{{s.blood}}</td>
+    </tr>
+  </table>
+  <a class="btn btn-secondary" routerLink="/student-form">Back</a>
+</div>

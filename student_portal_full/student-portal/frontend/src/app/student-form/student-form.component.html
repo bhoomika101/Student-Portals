@@ -1,0 +1,14 @@
+<div class="card p-4">
+  <h3>Student Details</h3>
+  <form (ngSubmit)="addStudent()">
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.name" name="name" placeholder="Student Name" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.age" name="age" placeholder="Age" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.class" name="class" placeholder="Class" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.section" name="section" placeholder="Section" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.father" name="father" placeholder="Father's Name" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.mother" name="mother" placeholder="Mother's Name" required></div>
+    <div class="mb-2"><input class="form-control" [(ngModel)]="student.blood" name="blood" placeholder="Blood Group" required></div>
+    <button class="btn btn-primary">Save</button>
+    <button class="btn btn-info ms-2" type="button" (click)="showData()">Show All Students</button>
+  </form>
+</div>

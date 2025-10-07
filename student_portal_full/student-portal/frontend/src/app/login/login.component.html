@@ -1,0 +1,13 @@
+<div class="card p-4">
+  <h3>Login</h3>
+  <form (ngSubmit)="onLogin()">
+    <div class="mb-2">
+      <input class="form-control" [(ngModel)]="username" name="username" placeholder="Username" required>
+    </div>
+    <div class="mb-2">
+      <input class="form-control" [(ngModel)]="password" name="password" placeholder="Password" type="password" required>
+    </div>
+    <button class="btn btn-success">Login</button>
+    <a class="btn btn-link" routerLink="/">Create new account</a>
+  </form>
+</div>
